@@ -1,0 +1,32 @@
+<svg width="102" height="22" viewBox="0 0 102 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="mask0_692_881" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="21" height="22">
+<rect x="0.807129" y="0.973145" width="20.1869" height="20.1869" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask0_692_881)">
+<path d="M5.70679 18.6366L7.07361 12.7277L2.4895 8.7534L8.54558 8.2277L10.9007 2.65527L13.2559 8.2277L19.3119 8.7534L14.7278 12.7277L16.0946 18.6366L10.9007 15.5034L5.70679 18.6366Z" fill="#F3C42B"/>
+</g>
+<mask id="mask1_692_881" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="20" y="0" width="22" height="22">
+<rect x="20.9939" y="0.973145" width="20.1869" height="20.1869" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask1_692_881)">
+<path d="M25.8931 18.6366L27.2599 12.7277L22.6758 8.7534L28.7319 8.2277L31.087 2.65527L33.4421 8.2277L39.4982 8.7534L34.9141 12.7277L36.2809 18.6366L31.087 15.5034L25.8931 18.6366Z" fill="#F3C42B"/>
+</g>
+<mask id="mask2_692_881" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="41" y="0" width="21" height="22">
+<rect x="41.1807" y="0.973145" width="20.1869" height="20.1869" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask2_692_881)">
+<path d="M46.0796 18.6366L47.4464 12.7277L42.8623 8.7534L48.9184 8.2277L51.2735 2.65527L53.6287 8.2277L59.6847 8.7534L55.1006 12.7277L56.4674 18.6366L51.2735 15.5034L46.0796 18.6366Z" fill="#F3C42B"/>
+</g>
+<mask id="mask3_692_881" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="61" y="0" width="21" height="22">
+<rect x="61.3677" y="0.973145" width="20.1869" height="20.1869" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask3_692_881)">
+<path d="M66.2666 18.6366L67.6334 12.7277L63.0493 8.7534L69.1054 8.2277L71.4605 2.65527L73.8157 8.2277L79.8717 8.7534L75.2876 12.7277L76.6545 18.6366L71.4605 15.5034L66.2666 18.6366Z" fill="#F3C42B"/>
+</g>
+<mask id="mask4_692_881" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="81" y="0" width="21" height="22">
+<rect x="81.5544" y="0.973145" width="20.1869" height="20.1869" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask4_692_881)">
+<path d="M86.4534 18.6366L87.8202 12.7277L83.2361 8.7534L89.2922 8.2277L91.6473 2.65527L94.0024 8.2277L100.059 8.7534L95.4744 12.7277L96.8412 18.6366L91.6473 15.5034L86.4534 18.6366Z" fill="#F3C42B"/>
+</g>
+</svg>

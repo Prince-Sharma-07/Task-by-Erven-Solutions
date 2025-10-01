@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+
+
+.slider-track {
+    animation: slideRightToLeft 3s linear infinite;
+}
+
+@keyframes slideRightToLeft {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%); 
+    }
+}
